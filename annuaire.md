@@ -1,2 +1,2 @@
-Titre : INfos Etudiants 
- Lieux:Laboratoire GIT ,CAP 25
+Titre : Service et Lieux
+ Lieux:Laboratoire GIT ,CAP 25Service:Gérer les documents administratifs
